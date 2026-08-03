@@ -1,0 +1,39 @@
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px 40px;
+    background-color: white;
+    box-shadow: 0px 1px 4px rgba(0,0,0,0.08);
+}
+
+.search-bar {
+    flex: 1;
+    max-width: 500px;
+    margin: 0 40px;
+}
+.search-bar input {
+    width: 100%;
+    padding: 10px 16px;
+    border: 1px solid #e5e5e5;
+    border-radius: 8px;
+    outline: none;
+}
+.nav-icons {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.sign-in-btn {
+    background: linear-gradient(135deg, #f97316, #ec4899);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+.sign-in-btn:hover {
+    transform: scale(1.05);
+}
