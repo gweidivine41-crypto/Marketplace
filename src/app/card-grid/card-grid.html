@@ -1,0 +1,46 @@
+<section class="popular-products">
+  <h2>Popular Products</h2>
+
+  <div class="products-grid">
+    <div class="product-card" *ngFor="let product of products">
+      <div class="product-card__media">
+        <img [src]="product.image" [alt]="product.title" class="product-card__img" />
+
+        <div class="product-card__badges" *ngIf="product.badges?.length">
+          <span
+            *ngFor="let badge of product.badges"
+            class="badge"
+            [class.badge--discount]="isDiscountBadge(badge)"
+            [class.badge--featured]="badge === 'Featured'"
+            [class.badge--condition]="badge === 'like-new' || badge === 'good'"
+          >
+            {{ badge }}
+          </span>
+        </div>
+
+        <span class="product-card__views">👁 {{ product.views }}</span>
+      </div>
+
+      <div class="product-card__body">
+        <h3 class="product-card__title">{{ product.title }}</h3>
+
+        <div class="product-card__rating">
+          <span class="star">★</span>
+          <span>{{ product.rating }} ({{ product.reviewCount }})</span>
+        </div>
+
+        <div class="product-card__price">
+          <span class="price-current">₣{{ formatPrice(product.price) }}</span>
+          <span class="price-original" *ngIf="product.originalPrice">
+            ₣{{ formatPrice(product.originalPrice) }}
+          </span>
+        </div>
+
+        <div class="product-card__meta">
+          <span class="meta-time">🕒 {{ product.postedAgo }}</span>
+          <span class="meta-category">{{ product.category }}</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
