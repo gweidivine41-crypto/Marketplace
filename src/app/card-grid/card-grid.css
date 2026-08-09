@@ -1,0 +1,155 @@
+.popular-products {
+  padding: 32px 24px;
+
+  h2 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 20px;
+  }
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+
+  @media (max-width: 1200px) {
+    grid-template-columns: repeat(6, 1fr);
+  }
+
+  @media (max-width: 900px) {
+    grid-template-columns: repeat(6, 1fr);
+  }
+
+  @media (max-width: 600px) {
+    grid-template-columns: repeat(6, 1fr);
+  }
+}
+
+.product-card {
+  background: #fff;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid #1a1919;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  cursor: pointer;
+
+}
+
+.product-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(217, 214, 214, 0.08);
+}
+
+.product-card__media {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  background: #f5f5f5;
+}
+
+.product-card__img {
+  width:auto;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.product-card__badges {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.product-card__views {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  background: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  font-size: 12px;
+  padding: 2px 8px;
+  border-radius: 12px;
+}
+
+.product-card__body {
+  padding: 14px;
+}
+
+.product-card__title {
+  font-size: 15px;
+  font-weight: 600;
+  margin: 0 0 6px;
+  color: #1a1a1a;
+}
+
+.product-card__rating {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 13px;
+  color: #555;
+  margin-bottom: 8px;
+}
+
+.product-card__rating .star {
+  color: #f5a623;
+}
+
+.product-card__price {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.product-card__price .price-current {
+  font-size: 17px;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+.product-card__price .price-original {
+  font-size: 13px;
+  color: #999;
+  text-decoration: line-through;
+}
+
+.product-card__meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #888;
+}
+
+.product-card__meta .meta-category {
+  background: #f0f0f0;
+  padding: 3px 8px;
+  border-radius: 6px;
+  font-weight: 500;
+  color: #444;
+}
+
+.badge {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 8px;
+  border-radius: 6px;
+  color: #fff;
+  width: fit-content;
+}
+
+.badge--featured {
+  background: #7c3aed;
+}
+
+.badge--discount {
+  background: #e63946;
+}
+
+.badge--condition {
+  background: #a855f7;
+}
